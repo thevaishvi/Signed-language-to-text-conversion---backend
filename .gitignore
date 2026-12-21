@@ -1,0 +1,31 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# Dataset backups
+dataset_backup_bad_sequences/
+
+# Large model files
+*.keras
+*.h5
+*.npy
+*.npz
+
+# MediaPipe model
+*.task
